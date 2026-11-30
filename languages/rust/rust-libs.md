@@ -156,7 +156,7 @@
     * std (SipHash 1-3, safest default)
     * [ahash](https://crates.io/crates/ahash) (faster alternative to SipHash)
   * Performance-oriented:
-    * [foldhash](https://crates.io/crates/foldhash) (general-purpose default)
+    * ⭐ [foldhash](https://crates.io/crates/foldhash) (general-purpose default)
     * [rustc-hash](https://crates.io/crates/rustc-hash) (especially for primitive/integer keys)
     * [nohash-hasher](https://crates.io/crates/nohash-hasher) ([nohash](https://crates.io/crates/nohash))
 
