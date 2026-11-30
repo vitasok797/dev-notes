@@ -14,7 +14,6 @@
 * [C#](languages/csharp.md)
 * [Delphi](languages/delphi.md)
 * [Fortran](languages/fortran.md)
-* [Julia](languages/julia.md)
 * [Lua](languages/lua.md)
 * [Python](languages/python.md)
 * [Rust](languages/rust)
@@ -25,10 +24,6 @@
    [language](languages/rust/rust-language.md),
    [libs](languages/rust/rust-libs.md))
 * [WebView](languages/webview/webview.md)
-
-## Prompts
-* [Prompts](prompts/prompts.md)
-* [C++ requirements](prompts/cpp-requirements.md)
 
 ## Topics
 * [AI](topics/AI.md)
