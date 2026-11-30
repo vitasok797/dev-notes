@@ -6,7 +6,9 @@
 ## Frameworks
 * [Tailwind CSS](https://tailwindcss.com/)
 * [Alpine.js](https://alpinejs.dev/)
-* [Fabric.js](https://www.fabricjs.com/)
+* 2D canvas:
+  * [Fabric.js](https://www.fabricjs.com/)
+  * [Konva](https://konvajs.org/)
 * [Vue](https://vuejs.org/):
   * UI:
     * [Element Plus](https://element-plus.org/)
