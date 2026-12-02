@@ -5,6 +5,13 @@
 * [Git cheatsheet](cheatsheets/git.md)
 
 ## Languages
+* ⭐ [Rust](languages/rust)
+  ([OLD](languages/rust/rust-OLD.md),
+   [develop](languages/rust/rust-develop.md),
+   [guidelines](languages/rust/rust-guidelines.md),
+   [interop](languages/rust/rust-interop.md),
+   [language](languages/rust/rust-language.md),
+   [libs](languages/rust/rust-libs.md))
 * [C++](languages/cpp)
   ([develop](languages/cpp/cpp-develop.md),
    [guidelines](languages/cpp/cpp-guidelines.md),
@@ -16,13 +23,6 @@
 * [Fortran](languages/fortran.md)
 * [Lua](languages/lua.md)
 * [Python](languages/python.md)
-* [Rust](languages/rust)
-  ([OLD](languages/rust/rust-OLD.md),
-   [develop](languages/rust/rust-develop.md),
-   [guidelines](languages/rust/rust-guidelines.md),
-   [interop](languages/rust/rust-interop.md),
-   [language](languages/rust/rust-language.md),
-   [libs](languages/rust/rust-libs.md))
 * [WebView](languages/webview/webview.md)
 
 ## Topics
