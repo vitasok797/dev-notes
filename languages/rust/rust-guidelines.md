@@ -21,6 +21,7 @@
   * [`Into<String>`](guidelines/arg-into-string.md)
   * [Flexible argument types](guidelines/arg-flexible-types.md)
   * [Named, optional and default](guidelines/arg-named-optional-default.md)
+* [Closure capture modes](guidelines/closure-capture-modes.md)
 * ⚠️ [Lambda type inference](guidelines/lambda-type-inference.md)
 
 ## Iterators
@@ -32,6 +33,7 @@
 
 ## Pattern matching
 * [`matches!` macro](guidelines/matches.md)
+* [Match iterator sequence](guidelines/match-iterator-sequence.md)
 
 ## Patterns
 * ⚠️ [Decorator](guidelines/decorator.md)
@@ -61,3 +63,4 @@
 * [Block expressions](guidelines/block-expressions.md)
 * [Check value in list](guidelines/check-value-in-list.md)
 * [One-time initialization](guidelines/one-time-init.md)
+* [Static assert](guidelines/static-assert.md)
