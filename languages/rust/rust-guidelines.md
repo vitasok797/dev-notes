@@ -27,7 +27,11 @@
 * [Filter `Result`](guidelines/filter-result.md)
 
 ## Math
+* [Check number in range](guidelines/check-number-in-range.md)
 * [Float range](guidelines/float-range.md)
+
+## Pattern matching
+* [`matches!` macro](guidelines/matches.md)
 
 ## Patterns
 * ⚠️ [Decorator](guidelines/decorator.md)
@@ -36,6 +40,10 @@
 
 ## String
 * [`String` creation from literal](guidelines/string-creation.md)
+
+## System
+* [Environment variables](guidelines/environment-variables.md)
+* [Platform specific](guidelines/platform-specific.md)
 
 ## Traits
 * [`Default` for generic structs](guidelines/default-for-generic-structs.md)
@@ -50,10 +58,6 @@
 * [Smart pointers with slices](guidelines/smart-pointers-with-slices.md)
 
 ## Var
-* [`matches!` macro](guidelines/matches.md)
 * [Block expressions](guidelines/block-expressions.md)
-* [Check number in range](guidelines/check-number-in-range.md)
 * [Check value in list](guidelines/check-value-in-list.md)
-* [Environment variables](guidelines/environment-variables.md)
 * [One-time initialization](guidelines/one-time-init.md)
-* [Platform specific](guidelines/platform-specific.md)
