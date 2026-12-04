@@ -233,6 +233,9 @@
 * [rstest](https://crates.io/crates/rstest)
 
 ## Text
+* Case convert:
+  * [heck](https://crates.io/crates/heck)
+  * [convert_case](https://crates.io/crates/convert_case)
 * Convert:
   * ⭐ [encoding_rs](https://crates.io/crates/encoding_rs)
   * [translit](https://crates.io/crates/translit)
@@ -252,7 +255,6 @@
   * [unicase](https://crates.io/crates/unicase) (caseless strings compare using unicode case-folding)
   * [unicode-normalization](https://crates.io/crates/unicode-normalization)
 * [textwrap](https://crates.io/crates/textwrap)
-* [heck](https://crates.io/crates/heck) (case conversion)
 
 ## Time
 * [time](https://crates.io/crates/time)
