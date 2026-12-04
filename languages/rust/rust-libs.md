@@ -138,7 +138,7 @@
   * [rust_qt_binding_generator](https://crates.io/crates/rust_qt_binding_generator)
   * [qmetaobject](https://crates.io/crates/qmetaobject)
 * WebView:
-  * [tauri](https://crates.io/crates/tauri)
+  * ⭐ [tauri](https://crates.io/crates/tauri)
 * Plot:
   * [plotly](https://crates.io/crates/plotly)
   * [plotters](https://crates.io/crates/plotters)
