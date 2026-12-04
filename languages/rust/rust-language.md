@@ -68,5 +68,5 @@
 
 ## Var 📌
 * ⭐ [Prototyping in Rust](https://corrode.dev/blog/prototyping/)
-* [(Habr) Так ли токсичен синтаксис Rust?](https://habr.com/ru/post/532660/)
+* [(Habr) #[inline] в Rust — это не про инлайнинг. И вот почему вы расставляете его не там](https://habr.com/ru/companies/beget/articles/1006598/)
 * [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
