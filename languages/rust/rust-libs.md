@@ -253,10 +253,10 @@
   * [comfy-table](https://crates.io/crates/comfy-table)
 * Unicode:
   * Caseless:
-    * [unicase](https://crates.io/crates/unicase) (caseless strings compare using unicode case-folding)
+    * [unicase](https://crates.io/crates/unicase)
     * [caseless](https://crates.io/crates/caseless)
   * [unicode-normalization](https://crates.io/crates/unicode-normalization)
-* [textwrap](https://crates.io/crates/textwrap) ((wrapping and indenting text))
+* [textwrap](https://crates.io/crates/textwrap) (wrapping and indenting text)
 
 ## Time
 * [time](https://crates.io/crates/time)
@@ -284,6 +284,7 @@
 * Numeric:
   * ⭐ [num](https://crates.io/crates/num) ([num-traits](https://crates.io/crates/num-traits), [num-integer](https://crates.io/crates/num-integer))
   * [az](https://crates.io/crates/az)
+  * [num-cmp](https://crates.io/crates/num-cmp)
   * [ord_subset](https://crates.io/crates/ord_subset)
 * Units:
   * [uom](https://crates.io/crates/uom)
