@@ -17,10 +17,10 @@
 ## Functions
 * Arguments:
   * [`AsRef<>`](guidelines/arg-asref.md)
-  * [`Into<*numeric*>`](guidelines/arg-into-numeric.md)
   * [`Into<String>`](guidelines/arg-into-string.md)
   * [Flexible argument types](guidelines/arg-flexible-types.md)
   * [Named, optional and default](guidelines/arg-named-optional-default.md)
+  * [Numeric](guidelines/arg-into-numeric.md)
 * [Closure capture modes](guidelines/closure-capture-modes.md)
 * ⚠️ [Lambda type inference](guidelines/lambda-type-inference.md)
 
