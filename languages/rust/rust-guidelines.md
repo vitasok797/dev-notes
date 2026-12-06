@@ -24,6 +24,9 @@
 * [Closure capture modes](guidelines/closure-capture-modes.md)
 * ⚠️ [Lambda type inference](guidelines/lambda-type-inference.md)
 
+## Generic
+* [Polymorphization](guidelines/polymorphization.md)
+
 ## Iterators
 * [Filter `Result`](guidelines/filter-result.md)
 
