@@ -240,12 +240,11 @@
   * ⭐ [encoding_rs](https://crates.io/crates/encoding_rs)
   * [translit](https://crates.io/crates/translit)
 * Format:
-  * []()
-  * []()
-  * []()
-  * []()
-  * []()
-  * []()
+  * [strfmt](https://crates.io/crates/strfmt)
+  * [formatx](https://crates.io/crates/formatx)
+  * [dynfmt](https://crates.io/crates/dynfmt)
+  * [dyn-fmt](https://crates.io/crates/dyn-fmt)
+  * [rt-format](https://crates.io/crates/rt-format)
 * Line endings:
   * [newline-converter](https://crates.io/crates/newline-converter)
   * [newline_normalizer](https://crates.io/crates/newline_normalizer)
