@@ -54,7 +54,7 @@
 * [`Default` for generic structs](guidelines/default-for-generic-structs.md)
 * ⚠️ [`Deref`, `Index`, method resolution, type coercions](guidelines/deref.md)
 * ⚠️ [`FromStr` vs `From<&str>`](guidelines/fromstr.md)
-* [Clone and reuse the resources](guidelines/clone_into.md)
+* [Clone borrowed data with resource reuse](guidelines/clone_into.md)
 
 ## Types
 * [Containers layout cheat sheet](guidelines/img/container-cheat-sheet.png)
