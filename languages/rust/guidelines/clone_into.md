@@ -1,1 +1,4 @@
-# Clone and reuse the resources
+# Clone borrowed data with resource reuse
+
+* [ToOwned::clone_into](https://doc.rust-lang.org/std/borrow/trait.ToOwned.html#method.clone_into)
+* [Clone::clone_from](https://doc.rust-lang.org/std/clone/trait.Clone.html#method.clone_from)
