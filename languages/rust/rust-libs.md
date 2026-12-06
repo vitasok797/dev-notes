@@ -239,6 +239,13 @@
 * Convert:
   * ⭐ [encoding_rs](https://crates.io/crates/encoding_rs)
   * [translit](https://crates.io/crates/translit)
+* Format:
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
+  * []()
 * Line endings:
   * [newline-converter](https://crates.io/crates/newline-converter)
   * [newline_normalizer](https://crates.io/crates/newline_normalizer)
@@ -248,9 +255,14 @@
 * Regex:
   * ⭐ [regex](https://crates.io/crates/regex)
   * [fancy-regex](https://crates.io/crates/fancy-regex)
-* Tabulate:
+* Table:
   * ☀️ [tabled](https://crates.io/crates/tabled)
-  * [comfy-table](https://crates.io/crates/comfy-table)
+  * ☀️ [prettytable-rs](https://crates.io/crates/prettytable-rs)
+  * ☀️ [comfy-table](https://crates.io/crates/comfy-table)
+* Templates:
+  * [askama](https://crates.io/crates/askama)
+  * [minijinja](https://crates.io/crates/minijinja)
+  * [tera](https://crates.io/crates/tera)
 * Unicode:
   * Caseless:
     * [unicase](https://crates.io/crates/unicase)
