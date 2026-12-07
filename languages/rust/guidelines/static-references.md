@@ -2,7 +2,7 @@
 
 In most scenarios where you need to safely create global `'static` references at runtime, **`OnceLock` or `LazyLock` is a better choice than `Box::leak`**, as they provide thread-safe initialization out of the box without extra boilerplate or the risk of accidentally leaking memory inside a loop.
 
-## Comparing approaches with an Application config example
+## Comparing approaches
 
 Let's say we need to load configuration settings at runtime and pass them as a `&'static Config` reference across multiple threads.
 
@@ -61,7 +61,7 @@ fn main() {
 ```
 
 ### 3. `std::sync::LazyLock`
-Requires no explicit initialization call in `main`—the data is created automatically the first time the variable is read.
+Requires no explicit initialization call in `main`. The data is created automatically the first time the variable is read.
 
 ```rust
 use std::sync::LazyLock;
@@ -99,6 +99,6 @@ fn main() {
 
 ## Which One Should You Choose?
 
-* **`LazyLock`** — Best when the data doesn't depend on arguments passed to `main()` (e.g., compiled regular expressions, reading environment variables).
-* **`OnceLock`** — Ideal when the data depends on runtime parameters (CLI arguments, config files) and initialization might fail.
-* **`Box::leak`** — Best reserved for cases where you need an exclusive mutable reference (`&'static mut T`), when the number of created objects is unknown ahead of time (e.g., a parser generating `'static` strings on the fly), or for FFI.
+* **`LazyLock`**: Best when the data doesn't depend on arguments passed to `main()` (e.g., compiled regular expressions, reading environment variables).
+* **`OnceLock`**: Ideal when the data depends on runtime parameters (CLI arguments, config files) and initialization might fail.
+* **`Box::leak`**: Best reserved for cases where you need an exclusive mutable reference (`&'static mut T`), when the number of created objects is unknown ahead of time (e.g., a parser generating `'static` strings on the fly), or for FFI.
