@@ -123,7 +123,7 @@
 * [crate-git-revision](https://crates.io/crates/crate-git-revision)
 
 ## GUI
-* GPUI:
+* ☀️ GPUI:
   * [gpui](https://crates.io/crates/gpui)
   * [gpui-component](https://crates.io/crates/gpui-component)
   * Community Edition:
