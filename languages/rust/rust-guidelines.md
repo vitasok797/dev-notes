@@ -69,3 +69,4 @@
 * [Check value in list](guidelines/check-value-in-list.md)
 * [One-time initialization](guidelines/one-time-init.md)
 * [Static assert](guidelines/static-assert.md)
+* [Static references](guidelines/static-references.md)
