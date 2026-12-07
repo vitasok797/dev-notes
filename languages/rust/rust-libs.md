@@ -123,6 +123,12 @@
 * [crate-git-revision](https://crates.io/crates/crate-git-revision)
 
 ## GUI
+* GPUI:
+  * [gpui](https://crates.io/crates/gpui)
+  * [gpui-component](https://crates.io/crates/gpui-component)
+  * Community Edition:
+    * [gpui-ce](https://crates.io/crates/gpui-ce)
+    * [gpui_ce_components](https://crates.io/crates/gpui_ce_components)
 * Iced:
   * [iced](https://crates.io/crates/iced)
   * [iced_aw](https://crates.io/crates/iced_aw) (additional widgets)
@@ -130,7 +136,6 @@
 * [slint](https://crates.io/crates/slint)
 * [gtk4-rs](https://crates.io/crates/gtk4)
 * [egui](https://crates.io/crates/egui)
-* [gpui](https://crates.io/crates/gpui), [gpui-component](https://crates.io/crates/gpui-component)
 * Qt:
   * [Qt Bridges](https://www.qt.io/development/qt-bridges)
   * [cxx-qt](https://crates.io/crates/cxx-qt) ([doc](https://kdab.github.io/cxx-qt/book/))
