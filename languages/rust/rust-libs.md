@@ -125,11 +125,15 @@
 ## GUI
 * ☀️ GPUI:
   * GPUI Crates:
-    * [gpui](https://crates.io/crates/gpui)
+    * [gpui](https://crates.io/crates/gpui) (official)
+    * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
     * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
   * GPUI Kit:
-    * [gpui-component](https://crates.io/crates/gpui-component)
+    * [gpui-component](https://crates.io/crates/gpui-component) (official)
+    * [gpui-kit](https://crates.io/crates/gpui-kit) (unofficial)
     * [gpui_ce_components](https://crates.io/crates/gpui_ce_components) (community edition)
+    * [gpuikit](https://crates.io/crates/gpuikit) (?)
+  * [gpui-archipelago](https://gpui-archipelago.github.io/)
 * Iced:
   * [iced](https://crates.io/crates/iced)
   * [iced_aw](https://crates.io/crates/iced_aw) (additional widgets)
