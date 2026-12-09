@@ -115,6 +115,10 @@
   * [rkyv](https://crates.io/crates/rkyv)
   * [wincode](https://crates.io/crates/wincode)
   * [bincode-next](https://crates.io/crates/bincode-next)
+* Kaitai Struct:
+  * [site](https://kaitai.io/)
+  * [runtime](https://github.com/kaitai-io/kaitai_struct_rust_runtime)
+  * [kaitai](https://crates.io/crates/kaitai) (unofficial)
 * XML: [*search*](https://crates.io/search?q=XML)
 * [base64](https://crates.io/crates/base64)
 
