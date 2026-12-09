@@ -70,3 +70,4 @@
 * ⭐ [Prototyping in Rust](https://corrode.dev/blog/prototyping/)
 * [(Habr) #[inline] в Rust — это не про инлайнинг. И вот почему вы расставляете его не там](https://habr.com/ru/companies/beget/articles/1006598/)
 * [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
+* Temporary lifetime: [1](https://blog.m-ou.se/super-let/), [2](https://smallcultfollowing.com/babysteps/blog/2023/03/15/temporary-lifetimes/)
