@@ -1,8 +1,9 @@
 # `Deref`, `Index`, method resolution, type coercions
 
-[Implementing the Deref Trait](https://doc.rust-lang.org/book/ch15-02-deref.html#implementing-the-deref-trait) \
+[Implementing the Deref Trait (The book)](https://doc.rust-lang.org/book/ch15-02-deref.html#implementing-the-deref-trait) \
 [The dereference operator](https://doc.rust-lang.org/reference/expressions/operator-expr.html#the-dereference-operator) \
 [Method-call expressions](https://doc.rust-lang.org/reference/expressions/method-call-expr.html) \
+[Field access expressions](https://doc.rust-lang.org/reference/expressions/field-expr.html) \
 [Type coercions](https://doc.rust-lang.org/reference/type-coercions.html)
 
 ## 1. The Dereference Operator `*` (`Deref` trait)
