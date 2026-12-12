@@ -138,11 +138,8 @@
     * [site](https://gpui-kit.com/)
   * Unofficial:
     * [gpui-archipelago](https://gpui-archipelago.github.io/)
-    * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
-    * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
-    * [gpui_ce_components](https://crates.io/crates/gpui_ce_components) (community edition)
-    * [gpuikit](https://crates.io/crates/gpuikit) (?)
   * Other component libraries:
+    * [gpuikit](https://crates.io/crates/gpuikit)
     * [guise-ui](https://crates.io/crates/guise-ui)
     * [adabraka-ui](https://crates.io/crates/adabraka-ui)
 * Iced:
