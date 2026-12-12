@@ -128,8 +128,12 @@
 
 ## GUI
 * ☀️ GPUI:
+  * Official:
+    * [crate](https://crates.io/crates/gpui)
+    * [github](https://github.com/zed-industries/gpui)
+    * [site](https://gpui.rs/)
+  * --------------
   * GPUI Crates:
-    * [gpui](https://crates.io/crates/gpui) (official)
     * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
     * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
   * GPUI Kit:
