@@ -133,7 +133,7 @@
     * [github](https://github.com/zed-industries/gpui)
     * [site](https://gpui.rs/)
   * GPUI Kit:
-    * [crate](https://crates.io/crates/gpui-kit) (depends on [gpui-pre](https://crates.io/crates/gpui-pre))
+    * [crate](https://crates.io/crates/gpui-kit) (depends on [gpui-pre](https://crates.io/crates/gpui-pre) or [gpui-fast](https://crates.io/crates/gpui-fast))
     * [github](https://github.com/longbridge/gpui-kit)
     * [site](https://gpui-kit.com/)
   * Other component libraries:
