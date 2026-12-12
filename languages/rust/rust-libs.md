@@ -136,6 +136,9 @@
     * [crate](https://crates.io/crates/gpui-kit)
     * [github](https://github.com/longbridge/gpui-kit)
     * [site](https://gpui-kit.com/)
+  * Other component libraries:
+    * [guise-ui](https://crates.io/crates/guise-ui)
+    * [adabraka-ui](https://crates.io/crates/adabraka-ui)
   * --------------
   * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
   * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
