@@ -132,6 +132,10 @@
     * [crate](https://crates.io/crates/gpui)
     * [github](https://github.com/zed-industries/gpui)
     * [site](https://gpui.rs/)
+  * GPUI Kit:
+    * [crate](https://crates.io/crates/gpui-kit)
+    * [github](https://github.com/longbridge/gpui-kit)
+    * [site](https://gpui-kit.com/)
   * --------------
   * GPUI Crates:
     * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
