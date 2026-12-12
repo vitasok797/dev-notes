@@ -136,16 +136,15 @@
     * [crate](https://crates.io/crates/gpui-kit) (depends on [gpui-pre](https://crates.io/crates/gpui-pre) or [gpui-fast](https://crates.io/crates/gpui-fast))
     * [github](https://github.com/longbridge/gpui-kit)
     * [site](https://gpui-kit.com/)
+  * Unofficial:
+    * [gpui-archipelago](https://gpui-archipelago.github.io/)
+    * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
+    * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
+    * [gpui_ce_components](https://crates.io/crates/gpui_ce_components) (community edition)
+    * [gpuikit](https://crates.io/crates/gpuikit) (?)
   * Other component libraries:
     * [guise-ui](https://crates.io/crates/guise-ui)
     * [adabraka-ui](https://crates.io/crates/adabraka-ui)
-  * --------------
-  * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
-  * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
-  * GPUI Kit:
-    * [gpui_ce_components](https://crates.io/crates/gpui_ce_components) (community edition)
-    * [gpuikit](https://crates.io/crates/gpuikit) (?)
-  * [gpui-archipelago](https://gpui-archipelago.github.io/)
 * Iced:
   * [iced](https://crates.io/crates/iced)
   * [iced_aw](https://crates.io/crates/iced_aw) (additional widgets)
