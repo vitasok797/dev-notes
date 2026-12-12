@@ -135,12 +135,12 @@
     ([github](https://github.com/longbridge/gpui-kit), [site](https://gpui-kit.com/))
   * Unofficial:
     * [gpui-archipelago](https://gpui-archipelago.github.io/)
-  * Components:
-    * [gpui-tray](https://crates.io/crates/gpui-tray)
   * Component libraries:
     * [gpuikit](https://crates.io/crates/gpuikit)
     * [guise-ui](https://crates.io/crates/guise-ui)
     * [adabraka-ui](https://crates.io/crates/adabraka-ui)
+  * Components:
+    * [gpui-tray](https://crates.io/crates/gpui-tray)
 * Iced:
   * [iced](https://crates.io/crates/iced)
   * [iced_aw](https://crates.io/crates/iced_aw) (additional widgets)
