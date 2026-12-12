@@ -30,6 +30,8 @@
 * ZeroMQ:
   * [zeromq](https://crates.io/crates/zeromq)
   * [rzmq](https://crates.io/crates/rzmq)
+* Sockets:
+  * ⭐ [socket2](https://crates.io/crates/socket2)
 
 ## Configuration
 * Command line arguments:
