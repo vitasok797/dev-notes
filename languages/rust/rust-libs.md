@@ -136,7 +136,7 @@
   * Unofficial:
     * [gpui-archipelago](https://gpui-archipelago.github.io/)
   * Components:
-    [gpui-tray](https://crates.io/crates/gpui-tray)
+    * [gpui-tray](https://crates.io/crates/gpui-tray)
   * Component libraries:
     * [gpuikit](https://crates.io/crates/gpuikit)
     * [guise-ui](https://crates.io/crates/guise-ui)
