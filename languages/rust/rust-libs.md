@@ -137,12 +137,9 @@
     * [github](https://github.com/longbridge/gpui-kit)
     * [site](https://gpui-kit.com/)
   * --------------
-  * GPUI Crates:
-    * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
-    * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
+  * [gpui-unofficial](https://crates.io/crates/gpui-unofficial) (automated builds of Zed's GPUI crates)
+  * [gpui-ce](https://crates.io/crates/gpui-ce) (community edition)
   * GPUI Kit:
-    * [gpui-component](https://crates.io/crates/gpui-component) (official)
-    * [gpui-kit](https://crates.io/crates/gpui-kit) (unofficial)
     * [gpui_ce_components](https://crates.io/crates/gpui_ce_components) (community edition)
     * [gpuikit](https://crates.io/crates/gpuikit) (?)
   * [gpui-archipelago](https://gpui-archipelago.github.io/)
