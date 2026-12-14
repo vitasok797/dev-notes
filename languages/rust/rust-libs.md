@@ -130,11 +130,8 @@
 
 ## GUI
 * ☀️ GPUI:
-  * [gpui](https://crates.io/crates/gpui)
-    ([github](https://github.com/zed-industries/gpui), [site](https://gpui.rs/))
-  * [gpui-kit](https://crates.io/crates/gpui-kit)
-    ([github](https://github.com/longbridge/gpui-kit), [site](https://gpui-kit.com/))
-    (depends on [gpui-pre](https://crates.io/crates/gpui-pre)/[gpui-fast](https://crates.io/crates/gpui-fast))
+  * [gpui](https://crates.io/crates/gpui) ([github](https://github.com/zed-industries/gpui), [site](https://gpui.rs/))
+  * [gpui-kit](https://crates.io/crates/gpui-kit) ([github](https://github.com/longbridge/gpui-kit), [site](https://gpui-kit.com/))
   * Unofficial:
     * [gpui-archipelago](https://gpui-archipelago.github.io/)
   * Component libraries:
