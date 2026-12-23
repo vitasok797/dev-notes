@@ -1,36 +1,7 @@
 [
   {
-    "context": "Workspace",
-    "bindings": {
-      // "shift shift": "file_finder::Toggle"
-    },
-  },
-  {
-    "context": "Editor && vim_mode == insert",
-    "bindings": {
-      // "j k": "vim::NormalBefore"
-    },
-  },
-  {
     "unbind": {
       "ctrl-q": "zed::Quit",
-    },
-  },
-  {
-    "bindings": {
-      "ctrl-w": "editor::ToggleBookmark",
-    },
-  },
-  {
-    "context": "Editor",
-    "bindings": {
-      "ctrl-q": [
-        "editor::ToggleComments",
-        {
-          "advance_downwards": false,
-          "comment_empty_lines": true,
-        },
-      ],
     },
   },
   {
@@ -75,46 +46,26 @@
   },
   {
     "context": "Editor",
-    "bindings": {
-      "shift-f2": "editor::Rename",
-    },
-  },
-  {
-    "context": "Editor",
     "unbind": {
       "f2": "editor::Rename",
     },
-  },
-  {
-    "context": "ProjectPanel",
-    "bindings": {
-      "shift-f2": "project_panel::Rename",
-    },
-  },
-  {
-    "context": "ProjectPanel",
-    "unbind": {
-      "f2": "project_panel::Rename",
-    },
-  },
-  {
     "bindings": {
       "f2": "editor::GoToNextBookmark",
-    },
-  },
-  {
-    "bindings": {
       "shift-f2": "editor::GoToPreviousBookmark",
-    },
-  },
-  {
-    "bindings": {
-      "ctrl-shift-b": "editor::ViewBookmarks",
+      "ctrl-w": "editor::ToggleBookmark",
+      "ctrl-q": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
     },
   },
   {
     "bindings": {
       "ctrl-b": "project_bookmarks::Toggle",
+      "ctrl-shift-b": "editor::ViewBookmarks",
     },
   },
 ]

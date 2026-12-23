@@ -1,4 +1,7 @@
 {
+  "session": {
+    "trust_all_worktrees": true,
+  },
   "git": {
     "inline_blame": {
       "enabled": false,
@@ -19,27 +22,10 @@
   "collaboration_panel": {
     "button": false,
   },
-  "languages": {
-    "Rust": {
-      "semantic_tokens": "full",
-    },
-    "YAML": {
-      "tab_size": 2,
-    },
-    "Markdown": {
-      "remove_trailing_whitespace_on_save": true,
-    },
-  },
-  "markdown_preview": {
-    "open_markdown_files_in_preview": true,
-  },
   "gutter": {
     "runnables": false,
     "breakpoints": false,
     "line_numbers": false,
-  },
-  "session": {
-    "trust_all_worktrees": true,
   },
   "telemetry": {
     "diagnostics": false,
@@ -63,6 +49,20 @@
     "mode": "dark",
     "light": "One Light",
     "dark": "JetBrains Dark",
+  },
+  "languages": {
+    "Rust": {
+      "semantic_tokens": "full",
+    },
+    "YAML": {
+      "tab_size": 2,
+    },
+    "Markdown": {
+      "remove_trailing_whitespace_on_save": true,
+    },
+  },
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true,
   },
   "lsp": {
     "rust-analyzer": {
