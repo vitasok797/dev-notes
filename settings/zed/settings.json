@@ -1,0 +1,112 @@
+{
+  "git": {
+    "inline_blame": {
+      "enabled": false,
+    },
+  },
+  "title_bar": {
+    "show_user_picture": false,
+    "show_user_menu": false,
+    "show_sign_in": false,
+  },
+  "status_bar": {
+    "line_endings_button": true,
+    "active_encoding_button": "enabled",
+  },
+  "tabs": {
+    "show_close_button": "hidden",
+  },
+  "collaboration_panel": {
+    "button": false,
+  },
+  "languages": {
+    "Rust": {
+      "semantic_tokens": "full",
+    },
+    "YAML": {
+      "tab_size": 2,
+    },
+    "Markdown": {
+      "remove_trailing_whitespace_on_save": true,
+    },
+  },
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true,
+  },
+  "gutter": {
+    "runnables": false,
+    "breakpoints": false,
+    "line_numbers": false,
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false,
+  },
+  "edit_predictions": {
+    "button": false,
+  },
+  "terminal": {
+    "font_size": 11.0,
+    "shell": {
+      "with_arguments": {
+        "title_override": "Terminal (cmd)",
+        "program": "cmd /k",
+        "args": [],
+      },
+    },
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "JetBrains Dark",
+  },
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "cargo": {
+          "features": "all",
+        },
+        "semanticHighlighting": {
+          "operator": {
+            "specialization": {
+              "enable": true,
+            },
+          },
+        },
+      },
+    },
+  },
+  "global_lsp_settings": {
+    "semantic_token_rules": [
+      {
+        "token_type": "negation",
+        "foreground_color": "#cccccc",
+        "background_color": "#770000",
+      },
+      {
+        "token_type": "operator",
+        "token_modifiers": ["controlFlow"],
+        "foreground_color": "#cccccc",
+        "background_color": "#770000",
+      },
+    ],
+  },
+  "inlay_hints": {
+    "enabled": false,
+    "toggle_on_modifiers_press": {
+      "control": true,
+      "shift": false,
+      "alt": true,
+    },
+  },
+  "buffer_font_size": 12.0,
+  "cli_default_open_behavior": "existing_window",
+  "enable_language_server": true,
+  "scroll_beyond_last_line": "off",
+  "scroll_sensitivity": 2.0,
+  "suggest_extensions": true,
+}

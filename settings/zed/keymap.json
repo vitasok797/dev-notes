@@ -1,0 +1,120 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "unbind": {
+      "ctrl-q": "zed::Quit",
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-w": "editor::ToggleBookmark",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-q": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "SkillCreator > Editor",
+    "unbind": {
+      "ctrl-w": "workspace::CloseWindow",
+    },
+  },
+  {
+    "context": "SkillCreator",
+    "unbind": {
+      "ctrl-w": "workspace::CloseWindow",
+    },
+  },
+  {
+    "context": "SettingsWindow",
+    "unbind": {
+      "ctrl-w": "workspace::CloseWindow",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "ctrl-w": [
+        "pane::CloseActiveItem",
+        {
+          "close_pinned": false,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-w": [
+        "pane::CloseActiveItem",
+        {
+          "close_pinned": false,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "shift-f2": "editor::Rename",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "f2": "editor::Rename",
+    },
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "shift-f2": "project_panel::Rename",
+    },
+  },
+  {
+    "context": "ProjectPanel",
+    "unbind": {
+      "f2": "project_panel::Rename",
+    },
+  },
+  {
+    "bindings": {
+      "f2": "editor::GoToNextBookmark",
+    },
+  },
+  {
+    "bindings": {
+      "shift-f2": "editor::GoToPreviousBookmark",
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-shift-b": "editor::ViewBookmarks",
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-b": "project_bookmarks::Toggle",
+    },
+  },
+]
