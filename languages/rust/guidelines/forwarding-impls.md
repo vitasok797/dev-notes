@@ -1,4 +1,4 @@
-# Forwarding impls for unsized trait objects
+# Forwarding implementations for unsized trait objects
 
 ## Code example
 
