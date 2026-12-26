@@ -55,13 +55,11 @@ Because `Self: Sized` methods are excluded from the `vtable`, calling them on `&
 
 ## Similar forwarding implementations in `std`
 
-This pattern—implementing a trait for `&mut T` or `Box<T>` with a `?Sized` bound—is used across `std` to let trait objects satisfy generic `T: Trait` bounds (which implicitly require `T: Sized`):
-
-| Trait | Forwarding implementation (`&mut` / `Box`) | Practical benefit |
+| Trait | Forwarding implementation | Practical benefit |
 | :--- | :--- | :--- |
-| **`Iterator`** | `impl<I: Iterator + ?Sized> Iterator for &mut I`<br>`impl<I: Iterator + ?Sized> Iterator for Box<I>` | Enables `for` loops and by-value adapters (`.map()`, `.take()`) on `&mut dyn Iterator` and `Box<dyn Iterator>`. |
-| **`std::io::Read`** | `impl<R: Read + ?Sized> Read for &mut R`<br>`impl<R: Read + ?Sized> Read for Box<R>` | Allows passing `&mut dyn Read` into generic functions expecting `R: Read` (e.g., `serde_json::from_reader`). |
-| **`std::io::Write`** | `impl<W: Write + ?Sized> Write for &mut W`<br>`impl<W: Write + ?Sized> Write for Box<W>` | Allows passing `&mut dyn Write` into formatting macros (`write!`) or serializers expecting `W: Write`. |
-| **`Future`** | `impl<F: Future + ?Sized + Unpin> Future for &mut F`<br>`impl<P> Future for Pin<P>` *(where `P::Target: Future`)* | Allows `.await`ing a `Pin<Box<dyn Future>>` or `&mut dyn Future` without knowing the concrete future type. |
-| **`FnMut` / `Fn`** | `impl<A, F: ?Sized + FnMut<A>> FnMut<A> for &mut F`<br>`impl<A, F: ?Sized + FnMut<A>, A2> FnMut<A> for Box<F, A2>` | Lets you pass `&mut dyn FnMut()` or `Box<dyn FnMut()>` to higher-order functions taking `F: FnMut()`. |
-| **`Hasher`** | `impl<H: Hasher + ?Sized> Hasher for &mut H`<br>`impl<H: Hasher + ?Sized> Hasher for Box<H>` | Enables passing `&mut dyn Hasher` to `Hash::hash(&self, state: &mut H)` where `H: Hasher` is generic. |
+| `Iterator` | `impl<I: Iterator + ?Sized> Iterator for &mut I`<br>`impl<I: Iterator + ?Sized> Iterator for Box<I>` | Enables `for` loops and by-value adapters (`.map()`, `.take()`) on `&mut dyn Iterator` and `Box<dyn Iterator>`. |
+| `std::io::Read` | `impl<R: Read + ?Sized> Read for &mut R`<br>`impl<R: Read + ?Sized> Read for Box<R>` | Allows passing `&mut dyn Read` into generic functions expecting `R: Read` (e.g., `serde_json::from_reader`). |
+| `std::io::Write` | `impl<W: Write + ?Sized> Write for &mut W`<br>`impl<W: Write + ?Sized> Write for Box<W>` | Allows passing `&mut dyn Write` into formatting macros (`write!`) or serializers expecting `W: Write`. |
+| `Future` | `impl<F: Future + ?Sized + Unpin> Future for &mut F`<br>`impl<P> Future for Pin<P>` *(where `P::Target: Future`)* | Allows `.await`ing a `Pin<Box<dyn Future>>` or `&mut dyn Future` without knowing the concrete future type. |
+| `FnMut` / `Fn` | `impl<A, F: ?Sized + FnMut<A>> FnMut<A> for &mut F`<br>`impl<A, F: ?Sized + FnMut<A>, A2> FnMut<A> for Box<F, A2>` | Lets you pass `&mut dyn FnMut()` or `Box<dyn FnMut()>` to higher-order functions taking `F: FnMut()`. |
+| `Hasher` | `impl<H: Hasher + ?Sized> Hasher for &mut H`<br>`impl<H: Hasher + ?Sized> Hasher for Box<H>` | Enables passing `&mut dyn Hasher` to `Hash::hash(&self, state: &mut H)` where `H: Hasher` is generic. |
