@@ -56,7 +56,7 @@
 * ⚠️ [`Deref`, `Index`, method resolution, type coercions](guidelines/deref.md)
 * ⚠️ [`FromStr` vs `From<&str>`](guidelines/fromstr.md)
 * [Clone data with resource reuse](guidelines/clone-into.md)
-* [Forwarding impls for unsized trait objects](guidelines/forwarding-impls.md)
+* [Forwarding implementations for unsized trait objects](guidelines/forwarding-impls.md)
 
 ## Types
 * [Containers layout cheat sheet](guidelines/img/container-cheat-sheet.png)
